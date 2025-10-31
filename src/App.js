@@ -516,8 +516,8 @@ export default function App() {
           onDragLeave={handleDragLeave}
           onDrop={handleDrop}
         >
-          <h1 className="text-3xl font-bold text-gray-800 mb-2">AI Color Analyzer</h1>
-          <p className="text-gray-600 mb-6">Upload your photo to get a custom color palette that suits your skin tone.</p>
+          <h1 className="text-3xl font-bold text-gray-800 mb-2">AI Skin Tone Color Analyzer</h1>
+          <p className="text-gray-600 mb-6">Upload a photo to get a precise AI analysis of your skin tone. Discover your 'Most Suitable' and 'Least Suitable' colors in seconds.</p>
           
           <input
             type="file"
